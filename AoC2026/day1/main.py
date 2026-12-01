@@ -3,8 +3,8 @@ from functools import reduce
 
 from icecream import ic
 
-file = open("sample.txt").read().splitlines()
 counts = defaultdict(int)
+file = open("sample.txt").read().splitlines()
 for line in file:
     counts[int(line)] += 1
 
